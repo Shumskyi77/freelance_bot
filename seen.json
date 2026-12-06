@@ -1,24 +1,4 @@
 {
-  "1667030": {
-    "ts": 1795948945.1576202,
-    "url": "https://freelancehunt.com/pl/project/bot-pocket-option/1667030.html"
-  },
-  "1667020": {
-    "ts": 1795948945.157621,
-    "url": "https://freelancehunt.com/pl/project/diagnostika-ta-usunennya-tehnichnoyi-problemi/1667020.html"
-  },
-  "1667011": {
-    "ts": 1795948945.1576223,
-    "url": "https://freelancehunt.com/pl/project/stvorennya-saytu/1667011.html"
-  },
-  "1667042": {
-    "ts": 1795948945.1576178,
-    "url": "https://freelancehunt.com/pl/project/rozrobiti-dlya-obladnannya-na-bazi/1667042.html"
-  },
-  "1667041": {
-    "ts": 1795948945.157619,
-    "url": "https://freelancehunt.com/pl/project/posting-analitika/1667041.html"
-  },
   "1667060": {
     "ts": 1795978524.6029682,
     "url": "https://freelancehunt.com/pl/project/stvoriti-universalniy-sayt-dlya-tovariki/1667060.html"
@@ -26,10 +6,6 @@
   "1667046": {
     "ts": 1795978524.6029696,
     "url": "https://freelancehunt.com/pl/project/testuvannya-ta-code-review-omnikanalnoyi-saas-platformi/1667046.html"
-  },
-  "1667097": {
-    "ts": 1795948945.1576087,
-    "url": "https://freelancehunt.com/pl/project/generator-pdf-dokumentiv-za-moyimi-shablonami-python/1667097.html"
   },
   "1667144": {
     "ts": 1796032687.9263432,
@@ -252,15 +228,15 @@
     "url": "https://freelancehunt.com/pl/project/ischem-ai-razrabotchika-dlya-sozdaniya-content/1667919.html"
   },
   "1668121": {
-    "ts": 1796528062.7641203,
+    "ts": 1796560613.206873,
     "url": "https://freelancehunt.com/pl/project/spetsialist-po-vnedreniyu-ii/1668121.html"
   },
   "1668109": {
-    "ts": 1796510673.0488603,
+    "ts": 1796560613.2068808,
     "url": "https://freelancehunt.com/pl/project/parser-sayta-avtoria/1668109.html"
   },
   "1668104": {
-    "ts": 1796510673.0488677,
+    "ts": 1796560613.206882,
     "url": "https://freelancehunt.com/pl/project/onovlennya-internet-magazinu-ocstore-2-3-na/1668104.html"
   },
   "1668092": {
@@ -296,11 +272,11 @@
     "url": "https://freelancehunt.com/pl/project/frog-case-telegram-bot/1668161.html"
   },
   "1668154": {
-    "ts": 1796528062.7641132,
+    "ts": 1796560613.2068703,
     "url": "https://freelancehunt.com/pl/project/vidnovlennya-vidalenogo-akaunta/1668154.html"
   },
   "1668147": {
-    "ts": 1796528062.7641187,
+    "ts": 1796560613.2068715,
     "url": "https://freelancehunt.com/pl/project/parsing/1668147.html"
   },
   "1668127": {
@@ -312,11 +288,11 @@
     "url": "https://freelancehunt.com/pl/project/razrabotka-veb-magazina-na-asp-net/1668173.html"
   },
   "1668197": {
-    "ts": 1796528062.7641115,
+    "ts": 1796560613.2068682,
     "url": "https://freelancehunt.com/pl/project/ischu-gramotnogo-php-progera-ispravit-oshibku/1668197.html"
   },
   "1668241": {
-    "ts": 1796528062.76411,
+    "ts": 1796560613.2068663,
     "url": "https://freelancehunt.com/pl/project/ischu-python-razrabotchika-dlya-telegram-bota-analiza-otc/1668241.html"
   },
   "1668283": {
@@ -326,5 +302,9 @@
   "1668281": {
     "ts": 1796528062.764108,
     "url": "https://freelancehunt.com/pl/project/razrabotka-intellektualnogo-telegram-bota/1668281.html"
+  },
+  "1668295": {
+    "ts": 1796560613.2068624,
+    "url": "https://freelancehunt.com/pl/project/sozdanie-telegram-bota-dlya-postinga-saytov/1668295.html"
   }
 }
